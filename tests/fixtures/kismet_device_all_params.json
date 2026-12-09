@@ -1,0 +1,10 @@
+[
+  {
+        "kismet.device.base.macaddr": "02:00:00:00:00:01",
+        "kismet.device.base.manuf": "Example Manufacturer",
+        "kismet.device.base.type": "Wi-Fi Client",
+        "kismet.device.base.packets.total": 1500,
+        "kismet.device.base.packets.data": 1200,
+        "kismet.device.base.datasize": 900000
+    }
+]
